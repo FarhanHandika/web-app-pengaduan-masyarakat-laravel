@@ -1,0 +1,278 @@
+/* CSS global */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #fff;
+    background-color: #333;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.header {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    position: relative;
+}
+
+.header::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.6); /* Overlay color */
+}
+
+
+.hero-section {
+    height: 100vh; /* Tinggi penuh layar */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: url('../asset/images/hero.jpg'); /* Ganti path sesuai file Anda */
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    text-align: center;
+    color: white;
+}
+
+.hero-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6); /* Overlay gelap */
+    z-index: 0;
+}
+
+.hero-section h1,
+.hero-section p,
+.hero-section .cta-button {
+    position: relative; /* Agar berada di atas overlay */
+    z-index: 1;
+}
+
+.hero-section h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.hero-section p {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+}
+
+.cta-button {
+    text-decoration: none;
+    background-color: #FFD700;
+    color: #333;
+    padding: 15px 30px;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: #ffa500;
+}
+
+/* CSS untuk Bagian Layanan */
+.services {
+    display: flex;
+    justify-content: space-around;
+    padding: 50px 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.service-item {
+    text-align: center;
+    max-width: 300px;
+}
+
+.service-item img {
+    width: 60px;
+    margin-bottom: 20px;
+}
+
+.service-item h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.service-item p {
+    font-size: 16px;
+    color: #666;
+}
+
+.footer {
+    background-color: #555555;
+    color: #fff;
+    padding: 20px 0;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer-section {
+    flex: 1;
+    margin: 0 20px;
+}
+
+.footer-section h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.footer-section p {
+    color: #999;
+    line-height: 1;
+}
+
+.newsletter-form {
+    display: flex;
+    margin-top: 10px;
+}
+
+.newsletter-form input {
+    padding: 10px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    width: 70%;
+}
+
+.newsletter-form button {
+    background-color: #FFD700;
+    color: #0a0a23;
+    padding: 10px;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.social-icons a {
+    color: #FFD700;
+    margin-right: 15px;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.social-icons a:hover {
+    color: #fff;
+}
+
+/* Navbar Styles */
+.navbar {
+    width: 100%;
+    position: fixed; /* Sticky Navbar */
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.6); /* Transparan hitam */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 50px;
+    z-index: 10;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar ul li {
+    display: inline;
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.navbar ul li a.active {
+    color: #FFD700; /* Warna kuning untuk link yang aktif */
+    font-weight: bold;
+}
+
+.navbar ul li a.active-span {
+    color: #FFD700; /* Warna kuning untuk span saat link aktif */
+}
+
+.navbar ul li a:hover {
+    color: #FFD700;
+}
+
+/* Atur background navbar saat scroll */
+.navbar.scrolled {
+    background-color: rgba(0, 0, 0, 0.9); /* Lebih gelap saat di-scroll */
+}
+
+.d-flex {
+    display: flex;
+}
+.justify-content-center {
+    justify-content: center;
+}
+.align-items-center {
+    align-items: center;
+}
+.vh-100 {
+    height: 100vh;
+}
+
+.badan{
+    height: 100vh;
+    background-image: url('../asset/images/login.jpeg'); /* Ganti path sesuai file Anda */
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.table{
+    /* height: 100vh; */
+    /* display: flex; */
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    text-align: center;
+    color: white;
+}
